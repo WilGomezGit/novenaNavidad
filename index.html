@@ -97,7 +97,9 @@ h1{font:400 clamp(36px,5vw,60px)/1.05 var(--t);margin:0;text-wrap:balance}
 #player div{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 16px}
 #player strong{flex:1;line-height:1.2}#player a{font-size:15px;padding:10px 4px}
 #player iframe{display:block;width:100%;height:200px;border:0}
-.sonando{padding-bottom:270px}
+#player.solo iframe{position:absolute;inset:0 auto auto 0;opacity:0;pointer-events:none}
+#player small{display:block;font-weight:400;font-size:14px;color:#dcecee}
+.sonando{padding-bottom:90px}.sonando.video{padding-bottom:270px}
 .song{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px}
 .song h2{font:700 18px var(--u);color:var(--red);margin:0 0 4px}.song p{margin:0}
 .end .ground{flex:none}.end .read{display:none}.end .hero{flex:1}
@@ -270,7 +272,7 @@ main{margin-left:0}
 
 </div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
 </main>
-<div id="player" role="region" aria-label="Reproductor" hidden><div><strong></strong><a target="_blank" rel="noopener">Ver en YouTube</a><button aria-label="Cerrar reproductor">✕</button></div></div>
+<div id="player" role="region" aria-label="Reproductor" hidden><div><strong><span></span><small role="status"></small></strong><a target="_blank" rel="noopener">Ver en YouTube</a><button aria-label="Detener la música">■</button></div></div>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -297,23 +299,29 @@ $('#close').onclick=()=>{if(wide.matches){pin(false);open.focus()}else toggle(fa
 veil.onclick=()=>toggle(false,true);wide.addEventListener('change',()=>toggle(false));
 const link=(id,cls,lab)=>`<a class="${cls}" href="#${id}"><small>${lab}</small>${$('#v-'+id).dataset.t}</a>`;
 let cur='';
-/* Canciones de los gozos: reproductor de YouTube, solo se carga al tocar un botón */
-const box=$('#player'),songs=$$('.oir button');
-const stop=()=>{$('iframe',box)?.remove();box.hidden=true;document.body.classList.remove('sonando');songs.forEach(b=>b.setAttribute('aria-pressed','false'))};
+/* Canciones de los gozos: suena solo la música del reproductor de YouTube, que se carga al tocar un botón.
+   Si el navegador no deja iniciar el sonido, se muestra el video para tocar ▶ */
+const box=$('#player'),songs=$$('.oir button'),YT='https://www.youtube.com';
+let wait=0,hello=0;
+const say=s=>{$('small',box).textContent=s};
+const video=on=>{box.classList.toggle('solo',!on);document.body.classList.toggle('video',on);const f=$('iframe',box);if(f)f.tabIndex=on?0:-1};
+const stop=()=>{clearTimeout(wait);clearInterval(hello);$('iframe',box)?.remove();box.hidden=true;document.body.classList.remove('sonando','video');songs.forEach(b=>b.setAttribute('aria-pressed','false'))};
 const play=b=>{
   const on=b.getAttribute('aria-pressed')==='true';stop();if(on)return;
   b.setAttribute('aria-pressed','true');
   const f=document.createElement('iframe'),id=b.dataset.yt;
-  f.title=b.textContent;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
-  f.src=`https://www.youtube.com/embed/${id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1`;
-  f.onload=()=>f.contentWindow?.postMessage('{"event":"listening"}','https://www.youtube.com');
-  $('strong',box).textContent=b.textContent;$('a',box).href='https://www.youtube.com/watch?v='+id;
-  box.append(f);box.hidden=false;document.body.classList.add('sonando');
+  f.title=b.textContent;f.allow='autoplay; encrypted-media; picture-in-picture';f.referrerPolicy='strict-origin-when-cross-origin';
+  f.src=`${YT}/embed/${id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+  f.onload=()=>{clearInterval(hello);hello=setInterval(()=>f.contentWindow?.postMessage('{"event":"listening","id":1,"channel":"widget"}',YT),300)};
+  $('span',box).textContent=b.textContent;$('a',box).href=YT+'/watch?v='+id;say('Cargando…');
+  box.append(f);video(false);box.hidden=false;document.body.classList.add('sonando');
+  wait=setTimeout(()=>{video(true);say('Toca ▶ en el video')},7000);
 };
 songs.forEach(b=>b.onclick=()=>play(b));$('button',box).onclick=stop;
-/* Al terminar la canción se cierra solo */
-addEventListener('message',e=>{if(e.origin!=='https://www.youtube.com'||e.source!==$('iframe',box)?.contentWindow)return;
-  try{const m=JSON.parse(e.data);if(m.info===0&&m.event==='onStateChange'||m.info?.playerState===0)stop()}catch{}});
+/* Avisos del reproductor: 1 suena, 0 terminó */
+addEventListener('message',e=>{if(e.origin!==YT||e.source!==$('iframe',box)?.contentWindow)return;
+  clearInterval(hello);let s;try{const m=JSON.parse(e.data);s=m.event==='onStateChange'?m.info:m.info?.playerState}catch{}
+  if(s===1){clearTimeout(wait);video(false);say('Sonando')}else if(s===0)stop()});
 const order=()=>['inicio','orden','oracion-diaria','dia-'+day,'virgen-maria','san-jose','nino-jesus','gozos','villancico','feliz-navidad'];
 const around=()=>{const o=order(),i=o.indexOf(cur);return[o[i-1],o[i+1]]};
 const show=first=>{
