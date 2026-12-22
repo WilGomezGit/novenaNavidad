@@ -86,6 +86,18 @@ h1{font:400 clamp(36px,5vw,60px)/1.05 var(--t);margin:0;text-wrap:balance}
 .gozos{counter-reset:g}.gozos li{counter-increment:g;position:relative;padding:14px 0 6px 52px}
 .gozos li::before{content:counter(g);position:absolute;left:0;top:12px;width:38px;text-align:center;font:400 30px/1.2 var(--t);color:var(--red)}
 .gozos p{margin:0 0 .4em}.read .res{font-style:italic;font-weight:500;color:#1b6b45}
+.oir{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.oir button{display:inline-flex;align-items:center;gap:9px;height:auto;min-height:44px;padding:8px 16px;border-radius:22px;background:#dbe9ec;color:var(--ink);line-height:1.2;text-align:left}
+.oir button:hover{background:#c8dde1}
+.oir button::before{content:"";flex:none;width:12px;height:14px;background:var(--red);clip-path:polygon(0 0,100% 50%,0 100%)}
+.oir [aria-pressed=true]{background:var(--red);color:#fff}.oir [aria-pressed=true]:hover{background:var(--red2)}
+.oir [aria-pressed=true]::before{height:12px;background:var(--gold);clip-path:none}
+#player{position:fixed;right:16px;bottom:16px;width:356px;z-index:7;background:var(--deep);border-radius:16px;overflow:hidden;box-shadow:0 8px 30px #021a2288}
+#player[hidden]{display:none}
+#player div{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 16px}
+#player strong{flex:1;line-height:1.2}#player a{font-size:15px;padding:10px 4px}
+#player iframe{display:block;width:100%;height:200px;border:0}
+.sonando{padding-bottom:270px}
 .song{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px}
 .song h2{font:700 18px var(--u);color:var(--red);margin:0 0 4px}.song p{margin:0}
 .end .ground{flex:none}.end .read{display:none}.end .hero{flex:1}
@@ -117,7 +129,7 @@ main{margin-left:0}
 .big .read .coro{position:static}.big .read,.big h1{hyphens:auto}.big h1,.big .home h1{font-size:32px}
 .big .pn{flex-direction:column}.big .pn a.n{margin-left:0;text-align:left}
 .big .days a{grid-template-columns:minmax(0,1fr)}
-@media(max-width:520px){#now{display:none}.zoom{margin-left:auto}}
+@media(max-width:520px){#player{left:8px;right:8px;bottom:8px;width:auto}#now{display:none}.zoom{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{#menu,#bar,#snow,.pn{display:none}main{margin:0}}
 </style></head><body>
@@ -245,7 +257,7 @@ main{margin-left:0}
 <section id="v-gozos" data-t="Gozos navideños" class="verse">
 <header class="hero"><div class="art"><img src="img/angeles.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 6</p><h1 tabindex="-1">Gozos navideños</h1><p class="sub">Después de cada estrofa, todos responden el estribillo.</p></div></header>
 <div class="ground"><div class="read">
-<p class="coro"><b>Todos</b>Dulce Jesús mío, mi Niño adorado: ¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p><ol class="gozos"><li><p>¡Oh Sapiencia suma del Dios soberano,<br>que a infantil alcance te rebajas sacro!<br>¡Oh Divino Niño, ven para enseñarnos<br>la prudencia que hace verdaderos sabios!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Oh Adonai potente que, a Moisés hablando,<br>de Israel al pueblo diste los mandatos!<br>¡Ah, ven prontamente para rescatarnos,<br>y que un niño débil muestre fuerte el brazo!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Oh raíz sagrada de Jesé, que en lo alto<br>presentas al orbe tu fragante nardo!<br>Dulcísimo Niño, que has sido llamado<br>lirio de los valles, bella flor del campo.</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Llave de David que abre al desterrado<br>las cerradas puertas del regio palacio!<br>¡Sácanos, oh Niño, con tu blanca mano,<br>de la cárcel triste que labró el pecado!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Oh lumbre de Oriente, sol de eternos rayos,<br>que entre las tinieblas tu esplendor veamos!<br>Niño tan precioso, dicha del cristiano,<br>luzca la sonrisa de tus dulces labios.</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Espejo sin mancha, Santo de los santos,<br>sin igual imagen del Dios soberano!<br>¡Borra nuestras culpas, salva al desterrado<br>y, en forma de Niño, da al mísero amparo!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Rey de las naciones, Emmanuel preclaro,<br>de Israel anhelo, pastor del rebaño!<br>¡Niño que apacientas con suave cayado<br>ya la oveja arisca, ya el cordero manso!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ábranse los cielos y llueva de lo alto<br>bienhechor rocío como riego santo!<br>¡Ven, hermoso Niño; ven, Dios humanado!<br>¡Luce, hermosa estrella! ¡Brota, flor del campo!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ven, que ya María previene sus brazos,<br>do su Niño vean en tiempo cercano!<br>¡Ven, que ya José, con anhelo sacro,<br>se dispone a hacerse de tu amor sagrario!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Del débil auxilio, del doliente amparo,<br>consuelo del triste, luz del desterrado!<br>¡Vida de mi vida, mi dueño adorado,<br>mi constante amigo, mi divino hermano!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ven ante mis ojos, de ti enamorados!<br>¡Bese ya tus plantas, bese ya tus manos!<br>Prosternado en tierra te tiendo los brazos,<br>y aun más que mis frases te dice mi llanto.</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ven, Salvador nuestro, por quien suspiramos!<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p></li></ol>
+<p class="coro"><b>Todos</b>Dulce Jesús mío, mi Niño adorado: ¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p><ol class="gozos"><li><p>¡Oh Sapiencia suma del Dios soberano,<br>que a infantil alcance te rebajas sacro!<br>¡Oh Divino Niño, ven para enseñarnos<br>la prudencia que hace verdaderos sabios!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Oh Adonai potente que, a Moisés hablando,<br>de Israel al pueblo diste los mandatos!<br>¡Ah, ven prontamente para rescatarnos,<br>y que un niño débil muestre fuerte el brazo!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Oh raíz sagrada de Jesé, que en lo alto<br>presentas al orbe tu fragante nardo!<br>Dulcísimo Niño, que has sido llamado<br>lirio de los valles, bella flor del campo.</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Llave de David que abre al desterrado<br>las cerradas puertas del regio palacio!<br>¡Sácanos, oh Niño, con tu blanca mano,<br>de la cárcel triste que labró el pecado!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Oh lumbre de Oriente, sol de eternos rayos,<br>que entre las tinieblas tu esplendor veamos!<br>Niño tan precioso, dicha del cristiano,<br>luzca la sonrisa de tus dulces labios.</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Espejo sin mancha, Santo de los santos,<br>sin igual imagen del Dios soberano!<br>¡Borra nuestras culpas, salva al desterrado<br>y, en forma de Niño, da al mísero amparo!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Rey de las naciones, Emmanuel preclaro,<br>de Israel anhelo, pastor del rebaño!<br>¡Niño que apacientas con suave cayado<br>ya la oveja arisca, ya el cordero manso!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Ábranse los cielos y llueva de lo alto<br>bienhechor rocío como riego santo!<br>¡Ven, hermoso Niño; ven, Dios humanado!<br>¡Luce, hermosa estrella! ¡Brota, flor del campo!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Ven, que ya María previene sus brazos,<br>do su Niño vean en tiempo cercano!<br>¡Ven, que ya José, con anhelo sacro,<br>se dispone a hacerse de tu amor sagrario!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Del débil auxilio, del doliente amparo,<br>consuelo del triste, luz del desterrado!<br>¡Vida de mi vida, mi dueño adorado,<br>mi constante amigo, mi divino hermano!</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Ven ante mis ojos, de ti enamorados!<br>¡Bese ya tus plantas, bese ya tus manos!<br>Prosternado en tierra te tiendo los brazos,<br>y aun más que mis frases te dice mi llanto.</p><p class="res">Ven a nuestras almas…</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li><li><p>¡Ven, Salvador nuestro, por quien suspiramos!<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p><div class="oir" role="group" aria-label="Escuchar canción"><button type="button" aria-pressed="false" data-yt="Ncs5Mwthmvo">Dulce Jesús mío, mi Niño adorado</button><button type="button" aria-pressed="false" data-yt="re96R2AaG1Q">Ven, ven, ven</button></div></li></ol>
 </div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
 <section id="v-villancico" data-t="Noche de paz" class="verse">
 <header class="hero"><div class="art"><img src="img/belen.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 7, villancico de cierre</p><h1 tabindex="-1">Noche de paz</h1><p class="sub">Villancico tradicional para cerrar el encuentro.</p></div></header>
@@ -258,6 +270,7 @@ main{margin-left:0}
 
 </div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
 </main>
+<div id="player" role="region" aria-label="Reproductor" hidden><div><strong></strong><a target="_blank" rel="noopener">Ver en YouTube</a><button aria-label="Cerrar reproductor">✕</button></div></div>
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -284,6 +297,23 @@ $('#close').onclick=()=>{if(wide.matches){pin(false);open.focus()}else toggle(fa
 veil.onclick=()=>toggle(false,true);wide.addEventListener('change',()=>toggle(false));
 const link=(id,cls,lab)=>`<a class="${cls}" href="#${id}"><small>${lab}</small>${$('#v-'+id).dataset.t}</a>`;
 let cur='';
+/* Canciones de los gozos: reproductor de YouTube, solo se carga al tocar un botón */
+const box=$('#player'),songs=$$('.oir button');
+const stop=()=>{$('iframe',box)?.remove();box.hidden=true;document.body.classList.remove('sonando');songs.forEach(b=>b.setAttribute('aria-pressed','false'))};
+const play=b=>{
+  const on=b.getAttribute('aria-pressed')==='true';stop();if(on)return;
+  b.setAttribute('aria-pressed','true');
+  const f=document.createElement('iframe'),id=b.dataset.yt;
+  f.title=b.textContent;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+  f.src=`https://www.youtube.com/embed/${id}?autoplay=1&playsinline=1&rel=0&enablejsapi=1`;
+  f.onload=()=>f.contentWindow?.postMessage('{"event":"listening"}','https://www.youtube.com');
+  $('strong',box).textContent=b.textContent;$('a',box).href='https://www.youtube.com/watch?v='+id;
+  box.append(f);box.hidden=false;document.body.classList.add('sonando');
+};
+songs.forEach(b=>b.onclick=()=>play(b));$('button',box).onclick=stop;
+/* Al terminar la canción se cierra solo */
+addEventListener('message',e=>{if(e.origin!=='https://www.youtube.com'||e.source!==$('iframe',box)?.contentWindow)return;
+  try{const m=JSON.parse(e.data);if(m.info===0&&m.event==='onStateChange'||m.info?.playerState===0)stop()}catch{}});
 const order=()=>['inicio','orden','oracion-diaria','dia-'+day,'virgen-maria','san-jose','nino-jesus','gozos','villancico','feliz-navidad'];
 const around=()=>{const o=order(),i=o.indexOf(cur);return[o[i-1],o[i+1]]};
 const show=first=>{
@@ -296,7 +326,7 @@ const show=first=>{
   $('#now').textContent=s.dataset.t;
   $$('[data-today]').forEach(a=>a.href='#dia-'+day);
   if(pn)pn.innerHTML=(p?link(p,'','Anterior'):'')+(n?link(n,'n','Siguiente'):'<a class="n" href="#inicio">Volver al inicio</a>');
-  toggle(false);scrollTo(0,0);if(!first)$('h1',s).focus({preventScroll:true});
+  toggle(false);stop();scrollTo(0,0);if(!first)$('h1',s).focus({preventScroll:true});
 };
 addEventListener('hashchange',()=>show());
 addEventListener('keydown',e=>{
