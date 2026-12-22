@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Novena de Navidad</title>
+<meta name="claude:search" content="Novena de Navidad (novena de aguinaldos) completa en español, del 16 al 24 de diciembre: oraciones, consideración de cada día, gozos y villancico. Se elige una sección en el menú de la izquierda y se lee o reza en familia. Noche verde azulada con nieve cayendo, menú rojo e ilustraciones del pesebre.">
+<meta name="description" content="Novena de Navidad completa: oraciones, nueve días, gozos y villancico.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8f1326">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238f1326'/%3E%3Cpath d='M16 3l3 10 10 3-10 3-3 10-3-10-10-3 10-3z' fill='%23ffd166'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,600;1,500&family=Berkshire+Swash&display=swap">
+<style>
+:root{color-scheme:light;--night:#04303a;--deep:#02202a;--red:#8f1326;--red2:#b71c33;--gold:#ffd166;--snow:#f6fafb;--ink:#12313a;--soft:#48636b;--side:292px;--z:1;
+--t:"Berkshire Swash",Georgia,serif;--u:"Alegreya Sans","Segoe UI",sans-serif;--r:Alegreya,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-anchor:none}
+body{margin:0;background:var(--night) linear-gradient(var(--deep),#07444d) fixed;color:#fff;font:17px/1.5 var(--u);overflow-x:clip}
+img{max-width:100%;display:block}a{color:inherit}
+ul,ol{list-style:none;margin:0;padding:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1:focus{outline:0}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+/* menú */
+#menu{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--red);z-index:9;overflow-y:auto;overscroll-behavior:contain;padding:0 12px 24px}
+#menu .brand{display:block;font:27px/1.05 var(--t);text-decoration:none;padding:4px 60px 14px 12px}
+#menu .lights{margin:0 -12px;width:calc(100% + 24px)}
+#menu h2{font:700 15px var(--u);color:var(--gold);margin:14px 12px 4px}
+#menu a,#menu .grp{display:flex;align-items:center;gap:10px;min-height:38px;padding:5px 12px;border-radius:10px;text-decoration:none;line-height:1.2}
+#menu li b{flex:none;width:22px;color:var(--gold);font-weight:700;text-align:center}
+#menu a:hover{background:var(--red2)}
+#menu a[aria-current]{background:var(--snow);color:var(--red);font-weight:700}
+#menu a[aria-current] b{color:var(--red)}
+#menu .sub9{margin-left:22px;border-left:2px solid #c9485a;padding-left:6px}
+#menu .hoy::after,.days .hoy strong::after{content:"Hoy";margin-left:auto;background:var(--gold);color:#4a0713;font:700 13px/1 var(--u);padding:4px 8px;border-radius:9px}
+.lights{display:block;height:44px}
+.lights circle{animation:tw 2.4s infinite alternate ease-in-out}.lights circle:nth-of-type(even){animation-delay:-1.4s}
+@keyframes tw{from{opacity:.45}to{opacity:1}}
+/* barra superior */
+#bar{position:sticky;top:0;z-index:8;display:flex;align-items:center;gap:10px;padding:8px 16px;background:var(--deep)}
+#now{flex:1;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{font:700 16px var(--u);color:#fff;background:#0b4b56;border:0;border-radius:10px;min-width:44px;height:44px;cursor:pointer}
+button:hover{background:#126370}button:disabled{opacity:.4;cursor:default}
+.zoom{display:flex;align-items:center;background:#0b4b56;border-radius:10px}.zoom button{font-size:24px;line-height:1}.zoom #pct{font-size:16px;min-width:62px}
+#open{display:inline-flex;align-items:center;gap:9px;padding:0 14px;background:var(--red2)}
+#veil{display:none}
+#close{position:absolute;right:12px;top:44px;background:var(--red2)}
+.hide{--side:0px}.hide #menu{transform:translateX(-101%);visibility:hidden}
+/* vistas */
+main{margin-left:var(--side)}
+.js section:not(.on){display:none}
+section{display:flex;flex-direction:column;min-height:calc((100vh - 60px)/var(--z));zoom:var(--z);overflow-wrap:break-word}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);align-items:center;gap:8px 32px;max-width:1120px;width:100%;margin:0 auto;padding:12px 40px 0}
+.tit{position:relative;z-index:2;padding-block:20px}.art{order:2}
+.art img{width:100%;height:auto;-webkit-mask:radial-gradient(closest-side,#000 78%,transparent);mask:radial-gradient(closest-side,#000 78%,transparent)}
+h1{font:400 clamp(36px,5vw,60px)/1.05 var(--t);margin:0;text-wrap:balance}
+.kick{margin:0 0 8px;color:var(--gold);font-weight:700;font-size:18px}
+.sub{font-size:20px;line-height:1.4;margin:14px 0 0;max-width:36ch;color:#dcecee}
+.home .hero{grid-template-columns:minmax(0,1fr) minmax(0,560px)}
+.home h1{font-size:clamp(44px,6.4vw,84px)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:8px 22px;border-radius:25px;background:var(--red2);font-weight:700;font-size:18px;text-decoration:none;line-height:1.2}
+.btn:hover{background:#d12a43}.btn.alt{background:#0d5561}.btn.alt:hover{background:#146b79}
+/* suelo de nieve */
+.ground{position:relative;z-index:2;flex:1;margin-top:64px;background:var(--snow);color:var(--ink);padding:16px 40px 48px}
+.ground::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:64px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 64' preserveAspectRatio='none'%3E%3Cpath d='M0 34C150 0 290 8 430 34S700 66 860 34s240-34 340-8v38H0z' fill='%23b9d8de'/%3E%3Cpath d='M0 50C130 18 270 20 420 46s270 22 420-2 250-24 360 0v20H0z' fill='%23f6fafb'/%3E%3C/svg%3E") center/100% 100%}
+.read{max-width:680px;margin:0 auto;font:20px/1.62 var(--r)}
+.read p{margin:0 0 1.05em}
+.read aside{font:18px/1.45 var(--u);background:#dcefe3;color:#0f3d2a;border-radius:16px;padding:16px 20px;margin-top:28px}
+.read aside b{display:block}
+.pn{max-width:680px;margin:36px auto 0;display:flex;gap:12px;justify-content:space-between}
+.pn a{display:flex;flex-direction:column;justify-content:center;min-height:60px;padding:8px 20px;border-radius:16px;text-decoration:none;font-weight:700;font-size:18px;line-height:1.2;background:#dbe9ec;color:var(--ink)}
+.pn a small{font-size:15px;font-weight:500}
+.pn a.n{background:var(--red);color:#fff;text-align:right;margin-left:auto}.pn a.n:hover{background:var(--red2)}.pn a:not(.n):hover{background:#c8dde1}
+.ground>h2{font:400 34px/1.1 var(--t);max-width:1040px;margin:0 auto 18px;color:var(--red)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1040px;margin:0 auto}
+.days a{display:block;height:100%;border-radius:18px;overflow:hidden;background:var(--night);color:#fff;text-decoration:none}
+.days img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 25%;height:auto}
+.days a:hover{background:var(--red)}
+.days span{display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center;padding:12px 16px 16px}
+.days b{grid-row:1/3;font:400 40px/1 var(--t);color:var(--gold);align-self:start}
+.days strong{font-size:20px;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}.days em{font-style:normal;line-height:1.25;color:#dcecee}
+.steps li+li{border-top:1px solid #c9dde1}
+.steps a{display:flex;gap:18px;align-items:center;padding:10px 8px;min-height:58px;text-decoration:none;font:500 21px/1.25 var(--u)}
+.steps a:hover{color:var(--red2)}
+.steps b{font:400 32px/1 var(--t);color:var(--red);width:26px;text-align:center}
+.read .coro{position:sticky;top:calc(68px/var(--z));background:var(--red);color:#fff;border-radius:16px;padding:12px 20px;font:500 19px/1.35 var(--u)}
+.coro b{display:block;color:var(--gold);font-size:.85em}
+.gozos{counter-reset:g}.gozos li{counter-increment:g;position:relative;padding:14px 0 6px 52px}
+.gozos li::before{content:counter(g);position:absolute;left:0;top:12px;width:38px;text-align:center;font:400 30px/1.2 var(--t);color:var(--red)}
+.gozos p{margin:0 0 .4em}.read .res{font-style:italic;font-weight:500;color:#1b6b45}
+.song{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px}
+.song h2{font:700 18px var(--u);color:var(--red);margin:0 0 4px}.song p{margin:0}
+.end .ground{flex:none}.end .read{display:none}.end .hero{flex:1}
+.mid .hero{grid-template-columns:minmax(0,1fr) minmax(0,42%);padding-inline:28px}.mid .home .hero{grid-template-columns:minmax(0,1fr) minmax(0,48%)}
+@media(max-width:959px){
+main{margin-left:0}
+#menu,.hide #menu{width:min(320px,86vw);transform:translateX(-101%);visibility:hidden;transition:transform .25s,visibility .25s}
+#menu.open,.hide #menu.open{transform:none;visibility:visible}#menu a,#menu .grp{min-height:44px;font-size:18px}
+#veil.open{display:block;position:fixed;inset:0;background:#021a22b3;z-index:8}
+}
+.nar .hero,.nar .home .hero{grid-template-columns:minmax(0,1fr);padding:0 20px;gap:0}
+.nar .art{order:0;margin:-6px auto 0;width:min(100%,340px)}
+.nar .home .art{width:min(100%,420px)}
+.nar .tit{padding:0 0 4px;margin-top:-14px}
+.nar .sub{font-size:19px;margin-top:10px}
+.nar .home h1{font-size:46px}
+.nar .cta{margin-top:18px}
+.nar .ground{margin-top:44px;padding:14px 20px 36px}
+.nar .ground::before{height:44px}
+.nar .days{grid-template-columns:minmax(0,1fr);gap:12px}
+.nar .days a{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center}
+.nar .days img{height:100%;aspect-ratio:auto;min-height:104px}
+.nar .song{grid-template-columns:minmax(0,1fr)}
+.nar .gozos li{padding-left:40px}
+.nar .gozos li::before{width:28px;font-size:26px}
+.nar .pn a{padding:8px 16px;font-size:17px}
+
+.nar .hero{grid-template-columns:minmax(0,1fr)!important}
+.big .read .coro{position:static}.big .read,.big h1{hyphens:auto}.big h1,.big .home h1{font-size:32px}
+.big .pn{flex-direction:column}.big .pn a.n{margin-left:0;text-align:left}
+.big .days a{grid-template-columns:minmax(0,1fr)}
+@media(max-width:520px){#now{display:none}.zoom{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{#menu,#bar,#snow,.pn{display:none}main{margin:0}}
+</style></head><body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div id="veil"></div>
+<nav id="menu" aria-label="Secciones de la novena">
+<svg class="lights" viewBox="0 0 292 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6Q49 34 98 8T196 8T292 6" fill="none" stroke="#4a0713" stroke-width="2"/><circle cx="22" cy="21" r="6" fill="#ffd166"/><circle cx="50" cy="26" r="6" fill="#5fd38a"/><circle cx="78" cy="20" r="6" fill="#ff9f43"/><circle cx="122" cy="8" r="6" fill="#7fe0ea"/><circle cx="150" cy="8" r="6" fill="#ffd166"/><circle cx="178" cy="8" r="6" fill="#5fd38a"/><circle cx="220" cy="18" r="6" fill="#ff9f43"/><circle cx="246" cy="21" r="6" fill="#7fe0ea"/><circle cx="272" cy="17" r="6" fill="#ffd166"/></svg>
+<button id="close" aria-label="Cerrar menú">✕</button>
+<a class="brand" href="#inicio">Novena de Navidad</a>
+<ul><li><a href="#inicio">Inicio</a></li><li><a href="#orden">Orden de cada noche</a></li></ul>
+<h2>Los siete pasos</h2><ul><li><a href="#oracion-diaria"><b>1</b>Oración para todos los días</a></li><li><a href="#dia-1" data-today><b>2</b>Consideración del día</a><ul class="sub9"><li><a href="#dia-1" data-day="1"><b>16</b>Día primero</a></li><li><a href="#dia-2" data-day="2"><b>17</b>Día segundo</a></li><li><a href="#dia-3" data-day="3"><b>18</b>Día tercero</a></li><li><a href="#dia-4" data-day="4"><b>19</b>Día cuarto</a></li><li><a href="#dia-5" data-day="5"><b>20</b>Día quinto</a></li><li><a href="#dia-6" data-day="6"><b>21</b>Día sexto</a></li><li><a href="#dia-7" data-day="7"><b>22</b>Día séptimo</a></li><li><a href="#dia-8" data-day="8"><b>23</b>Día octavo</a></li><li><a href="#dia-9" data-day="9"><b>24</b>Día noveno</a></li></ul></li><li><a href="#virgen-maria"><b>3</b>Oración a la Virgen María</a></li><li><a href="#san-jose"><b>4</b>Oración a San José</a></li><li><a href="#nino-jesus"><b>5</b>Oración al Niño Jesús</a></li><li><a href="#gozos"><b>6</b>Gozos navideños</a></li><li><a href="#villancico"><b>7</b>Villancico de cierre</a></li></ul>
+<ul><li><a href="#feliz-navidad">Feliz Navidad</a></li></ul>
+</nav>
+<main>
+<div id="bar"><button id="open" aria-expanded="false" aria-controls="menu"><svg width="18" height="14" aria-hidden="true"><path d="M0 1.5h18M0 7h18M0 12.5h18" stroke="#fff" stroke-width="2.4"/></svg>Menú</button><span id="now"></span><div class="zoom" role="group" aria-label="Zoom"><button id="less" aria-label="Alejar">−</button><button id="pct" aria-label="Volver al 100 %" title="Volver al 100 %">100%</button><button id="more" aria-label="Acercar">+</button></div></div>
+<section id="v-inicio" data-t="Novena de Navidad" class="home">
+<header class="hero"><div class="art"><img src="img/pesebre.jpg" alt="El Niño Jesús en el pesebre, con el buey, la mula y una oveja" width="1100" height="1100"></div><div class="tit"><p class="kick">16 al 24 de diciembre</p><h1 tabindex="-1">Novena de Navidad</h1><p class="sub">Una tradición que nos une, una alegría que compartimos.</p><p class="cta"><a class="btn" id="start" href="#oracion-diaria">Empezar la novena</a><a class="btn alt" href="#orden">Orden de cada noche</a></p></div></header>
+<div class="ground"><h2>Elige el día</h2><ol class="days"><li><a href="#dia-1" data-day="1"><img src="img/pastor.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>16</b><strong>Día primero</strong><em>El Verbo eterno y el amor que se hace cercano</em></span></a></li><li><a href="#dia-2" data-day="2"><img src="img/anunciacion.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>17</b><strong>Día segundo</strong><em>El sí de María</em></span></a></li><li><a href="#dia-3" data-day="3"><img src="img/angeles.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>18</b><strong>Día tercero</strong><em>La humanidad del Niño Jesús</em></span></a></li><li><a href="#dia-4" data-day="4"><img src="img/velas.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>19</b><strong>Día cuarto</strong><em>La obediencia y la oración</em></span></a></li><li><a href="#dia-5" data-day="5"><img src="img/familia.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>20</b><strong>Día quinto</strong><em>La espera de María y nuestro Belén interior</em></span></a></li><li><a href="#dia-6" data-day="6"><img src="img/belen.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>21</b><strong>Día sexto</strong><em>Confiar en la Providencia</em></span></a></li><li><a href="#dia-7" data-day="7"><img src="img/viaje.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>22</b><strong>Día séptimo</strong><em>El camino hacia Belén</em></span></a></li><li><a href="#dia-8" data-day="8"><img src="img/abrazo.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>23</b><strong>Día octavo</strong><em>Abrir la puerta del corazón</em></span></a></li><li><a href="#dia-9" data-day="9"><img src="img/reyes.jpg" alt="" width="1100" height="1100" loading="lazy"><span><b>24</b><strong>Día noveno</strong><em>El nacimiento del Salvador</em></span></a></li></ol></div></section>
+<section id="v-orden" data-t="Orden de cada noche" class="">
+<header class="hero"><div class="art"><img src="img/velas.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Antes de empezar</p><h1 tabindex="-1">Orden de cada noche</h1><p class="sub">Sigue estos siete pasos cada noche, del 16 al 24 de diciembre. Toca cualquiera para ir directo.</p></div></header>
+<div class="ground"><div class="read">
+<ol class="steps"><li><a href="#oracion-diaria"><b>1</b><span>Oración para todos los días</span></a></li><li><a href="#dia" data-today><b>2</b><span>Consideración del día</span></a></li><li><a href="#virgen-maria"><b>3</b><span>Oración a la Virgen María</span></a></li><li><a href="#san-jose"><b>4</b><span>Oración a San José</span></a></li><li><a href="#nino-jesus"><b>5</b><span>Oración al Niño Jesús</span></a></li><li><a href="#gozos"><b>6</b><span>Gozos navideños</span></a></li><li><a href="#villancico"><b>7</b><span>Villancico de cierre</span></a></li></ol><aside><b>Una sugerencia</b>Enciendan una vela, elijan quién lee cada parte, compartan sus intenciones y cierren dando gracias por el año vivido.</aside>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-oracion-diaria" data-t="Oración para todos los días" class="">
+<header class="hero"><div class="art"><img src="img/velas.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 1</p><h1 tabindex="-1">Oración para todos los días</h1><p class="sub">Se reza al comienzo de cada jornada.</p></div></header>
+<div class="ground"><div class="read">
+<p>Benignísimo Dios de infinita caridad, que tanto amasteis a los hombres, que les disteis en vuestro Hijo la mejor prenda de vuestro amor, para que, hecho hombre en las entrañas de una Virgen, naciese en un pesebre para nuestra salud y remedio; yo, en nombre de todos los mortales, os doy infinitas gracias por tan soberano beneficio.</p>
+<p>En retorno de él os ofrezco la pobreza, humildad y demás virtudes de vuestro Hijo humanado, suplicándoos por sus divinos méritos, por las incomodidades en que nació y por las tiernas lágrimas que derramó en el pesebre, que dispongáis nuestros corazones con humildad profunda, con amor encendido y con tal desprecio de todo lo terreno, para que Jesús recién nacido tenga en ellos su cuna y more eternamente. Amén.</p><aside><b>Al final</b>Rezar tres veces el Gloria al Padre.</aside>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-1" data-t="Día primero" class="">
+<header class="hero"><div class="art"><img src="img/pastor.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 16 de diciembre</p><h1 tabindex="-1">Día primero</h1><p class="sub">El Verbo eterno y el amor que se hace cercano</p></div></header>
+<div class="ground"><div class="read">
+<p>En el principio de los tiempos el Verbo reposaba en el seno de su Padre en lo más alto de los cielos; allí era la causa, a la par que el modelo, de toda la creación.</p>
+<p>En esas profundidades de una incalculable eternidad permanecía el Niño de Belén antes de que se dignara bajar a la tierra y tomar visiblemente posesión de la gruta de Belén. Allí debemos buscar sus principios, que jamás han comenzado; de allí debemos datar la genealogía de lo eterno, que no tiene antepasados, y contemplar la vida de complacencia infinita que allí llevaba.</p>
+<p>La vida del Verbo eterno en el seno de su Padre era una vida maravillosa y, sin embargo, ¡misterio sublime!, busca otra morada, una mansión creada. No era porque en su mansión eterna faltase algo a su infinita felicidad, sino porque su misericordia infinita anhelaba la redención y la salvación del género humano, que sin Él no podría verificarse.</p>
+<p>El pecado de Adán había ofendido a Dios y esa ofensa infinita no podía ser condonada sino por los méritos del mismo Dios.</p>
+<p>La raza de Adán había desobedecido y merecido un castigo eterno; era necesario, pues, para salvarla y satisfacer su culpa, que Dios, sin dejar el cielo, tomase la forma del hombre sobre la tierra y, con la obediencia a los designios de su Padre, expiase aquella desobediencia, ingratitud y rebeldía.</p>
+<p>Era necesario, en las miras de su amor, que tomase la forma, las debilidades y limitaciones del hombre; que creciese para darle crecimiento espiritual; que sufriese, para enseñarle a morir a sus pasiones y a su orgullo. Por eso el Verbo eterno, ardiendo en deseos de salvar al hombre, resolvió hacerse hombre también y así redimir al culpable.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-2" data-t="Día segundo" class="">
+<header class="hero"><div class="art"><img src="img/anunciacion.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 17 de diciembre</p><h1 tabindex="-1">Día segundo</h1><p class="sub">El sí de María</p></div></header>
+<div class="ground"><div class="read">
+<p>El Verbo eterno se halla a punto de tomar su naturaleza creada en la santa casa de Nazaret, en donde moraban María y José. Cuando la sombra del decreto divino vino a deslizarse sobre ella, María estaba sola y recogida en la oración. Pasaba las silenciosas horas de la noche en la unión más estrecha con Dios; y mientras oraba, el Verbo tomó posesión de su morada creada.</p>
+<p>Sin embargo, no llegó inopinadamente: antes de presentarse envió a un mensajero, el arcángel san Gabriel, para pedir a María, de parte de Dios, su consentimiento para la Encarnación. El Creador no quiso efectuar ese gran misterio sin la aquiescencia de su criatura.</p>
+<p>Aquel momento fue muy solemne: era potestativo en María rehusar. ¡Con qué adorables delicias, con qué inefable complacencia aguardaría la Santísima Trinidad a que María abriese los labios y pronunciase el “sí” que debió ser suave melodía para sus oídos, y con el cual se conformaba su profunda humildad a la omnipotente voluntad divina! La Virgen Inmaculada ha dado su asentimiento.</p>
+<p>El arcángel ha desaparecido. Dios se ha revestido de una naturaleza creada; la voluntad eterna está cumplida y la creación completa.</p>
+<p>En las regiones del mundo angélico estalla el júbilo inmenso, pero la Virgen María no lo oía ni le hubiese prestado atención: tenía inclinada la cabeza y su alma estaba sumida en el silencio que se asemejaba al de Dios. El Verbo se había hecho carne y, aunque todavía invisible para el mundo, habitaba ya entre los hombres que su inmenso amor había venido a rescatar.</p>
+<p>No era ya solo el Verbo eterno: era el Niño Jesús revestido de la apariencia humana, justificando el elogio de todas las generaciones al llamarle el más hermoso de los hijos de los hombres.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-3" data-t="Día tercero" class="">
+<header class="hero"><div class="art"><img src="img/angeles.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 18 de diciembre</p><h1 tabindex="-1">Día tercero</h1><p class="sub">La humanidad del Niño Jesús</p></div></header>
+<div class="ground"><div class="read">
+<p>Así había comenzado su vida encarnada el Niño Jesús. Consideremos el alma gloriosa y el santo cuerpo que había tomado, adorándolos profundamente. Admiremos, en primer lugar, el alma de ese Divino Niño y consideremos en ella la plenitud de su gracia santificadora; la de su ciencia beatífica, por la cual, desde el primer momento de su vida, vio la divina esencia más claramente que todos los ángeles y leyó lo pasado y lo por venir con todos sus arcanos conocimientos.</p>
+<p>No supo por adquisición nada que no supiese por infusión desde el primer momento de su ser; pero Él adoptó todas las debilidades de nuestra naturaleza a que dignamente podía someterse, aun cuando no fuese necesario para la gran obra que debía cumplir. Pidámosle que sus divinas facultades suplan la debilidad de las nuestras y les den nueva energía; que su memoria nos enseñe a recordar sus beneficios, su entendimiento a pensar en Él y su voluntad a no hacer sino lo que Él quiere y en servicio suyo. Del alma del Niño Jesús pasemos ahora a su cuerpo, que era un mundo de maravillas, una obra maestra de la mano de Dios.</p>
+<p>No era, como el nuestro, una traba para el alma; era, por el contrario, un nuevo elemento de santidad. Quiso que fuese pequeño y débil como el de los niños y sujeto a todas las incomodidades de la infancia, para asemejarse más a nosotros y participar de nuestras humillaciones.</p>
+<p>El Espíritu Santo formó ese cuerpo divino con tal delicadeza y capacidad de sentir, que pudiese sufrir en exceso para cumplir la gran obra de nuestra redención. La belleza de ese cuerpo divino fue superior a cuanto se ha imaginado jamás; la divina sangre que por sus venas empezó a circular desde el momento de la Encarnación es la que lava todas las manchas del mundo culpable.</p>
+<p>Pidámosle que lave las nuestras en el sacramento de la penitencia, para que el día de Navidad nos encuentre purificados, perdonados y dispuestos a recibirle con amor y provecho espiritual.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-4" data-t="Día cuarto" class="">
+<header class="hero"><div class="art"><img src="img/velas.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 19 de diciembre</p><h1 tabindex="-1">Día cuarto</h1><p class="sub">La obediencia y la oración</p></div></header>
+<div class="ground"><div class="read">
+<p>Desde el seno de su Madre comenzó el Niño Jesús a poner en práctica su entera sumisión a Dios, que continuó sin la menor interrupción durante toda su vida. Adoraba a su Eterno Padre, le amaba, se sometía a su voluntad y aceptaba con resignación el estado en que se hallaba, conociendo toda su debilidad, toda su humillación y todas sus incomodidades.</p>
+<p>¿Quién de nosotros quisiera retroceder a un estado semejante con el pleno goce de la razón y de la reflexión? ¿Quién podría sostener, a sabiendas, un martirio tan prolongado y penoso? Por ahí entró el Divino Niño en su dolorosa y humilde carrera; así empezó a anonadarse delante de su Padre, a enseñarnos lo que Dios merece por parte de su criatura, a expiar nuestro orgullo, origen de todos nuestros pecados, y a hacernos sentir toda la gravedad y el desorden del orgullo.</p>
+<p>Deseamos hacer una verdadera oración: empecemos por formarnos de ella una exacta idea, contemplando al Niño en el seno de su Madre. El Divino Niño ora, y ora del modo más excelente. No habla, no medita ni se deshace en tiernos afectos.</p>
+<p>Su mismo estado, aceptado con la intención de honrar a Dios, es su oración; ese estado expresa altamente todo lo que Dios merece y de qué modo quiere ser adorado por nosotros.</p>
+<p>Unámonos a las oraciones del Niño Dios en el seno de María; unámonos a su profundo abatimiento y sea este el primer afecto de nuestro sacrificio a Dios. Démonos a Dios, no para ser algo, como lo pretende continuamente nuestra vanidad, sino para ser nada; para renunciar a la estimación de nosotros mismos, a todo cuidado de nuestra grandeza, aunque sea espiritual, y a todo movimiento de vanagloria. Desaparezcamos a nuestros propios ojos y que Dios solo sea todo para nosotros.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-5" data-t="Día quinto" class="">
+<header class="hero"><div class="art"><img src="img/familia.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 20 de diciembre</p><h1 tabindex="-1">Día quinto</h1><p class="sub">La espera de María y nuestro Belén interior</p></div></header>
+<div class="ground"><div class="read">
+<p>Ya hemos visto la vida que llevaba el Niño Jesús en el seno de su purísima Madre; veamos hoy la vida que llevaba María durante el mismo espacio de tiempo. Detengámonos en ella si queremos comprender, en cuanto es posible a nuestra limitada capacidad, los sublimes misterios de la Encarnación y el modo como hemos de corresponder a ellos.</p>
+<p>María no cesaba de aspirar por el momento en que gozaría de esa visión beatífica terrestre: la faz de Dios encarnado. Estaba a punto de ver aquella faz humana que debía iluminar el cielo durante toda la eternidad; iba a leer el amor filial en aquellos mismos ojos cuyos rayos esparcirían para siempre la felicidad en millones de elegidos. Iba a ver aquel rostro todos los días, a todas horas y a cada instante durante muchos años. Iba a verle en la aparente ignorancia de la infancia, en los encantos particulares de la juventud y en la serenidad reflexiva de la edad madura. Podría estrechar aquella faz divina contra la suya con toda la libertad del amor materno; cubrir de besos los labios que deberían pronunciar la sentencia a todos los hombres; contemplarla a su gusto, dormida o despierta; hasta aprenderla de memoria. ¡Cuán ardientemente deseaba ese día!</p>
+<p>Tal era la expectativa de María. Era inaudita en sí misma, y por eso es el tipo magnífico de toda la vida cristiana. No nos contentemos con admirar a Jesús residiendo en María: Jesús nace continuamente en nosotros y de nosotros, por las buenas obras que nos hace capaces de cumplir y por nuestra cooperación a la gracia; de manera que el alma de quien se halla en gracia es un seno perpetuo de María, un Belén interior sin fin. Después de la comunión, Jesús habita en nosotros real y sustancialmente como Dios y como hombre, porque el mismo Niño que estaba en María está también en el Santísimo Sacramento. ¿Qué es todo esto sino una participación de la vida de María durante esos maravillosos meses y una expectativa llena de delicias como la suya?</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-6" data-t="Día sexto" class="">
+<header class="hero"><div class="art"><img src="img/belen.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 21 de diciembre</p><h1 tabindex="-1">Día sexto</h1><p class="sub">Confiar en la Providencia</p></div></header>
+<div class="ground"><div class="read">
+<p>Jesús había sido concebido en Nazaret, domicilio de José y María, y allí era de creerse que había de nacer, según todas las probabilidades. Pero Dios lo tenía dispuesto de otra manera y los profetas habían anunciado que el Mesías nacería en Belén de Judá, ciudad de David.</p>
+<p>Para que se cumpliese esa predicción, Dios se sirvió de un medio que no parecía tener relación con este objeto: la orden dada por el emperador Augusto de que todos los súbditos del Imperio romano se empadronasen en el lugar de donde eran originarios. María y José, como descendientes de David, no estaban dispensados de ir a Belén. Ni la situación de la Virgen Santísima ni la necesidad que tenía José del trabajo diario que les aseguraba la subsistencia pudieron eximirlos de este largo y penoso viaje, en la estación más rigurosa e incómoda del año.</p>
+<p>Jesús no ignora en qué lugar debe nacer e inspira a sus padres que se entreguen a la Providencia y concurran así, sin saberlo, a la ejecución de sus designios. Almas interiores, observad este manejo del Divino Niño, porque es muy importante para la vida espiritual: quien se ha entregado a Dios ya no ha de pertenecerse a sí mismo ni ha de querer a cada instante sino lo que Dios quiera para él; ha de seguirle con confianza aun en las cosas exteriores, tales como el cambio de lugar, dondequiera que le plazca conducirle. Esta dependencia y fidelidad inviolable aparece en toda la vida de Jesucristo; este es el punto en el cual se han esmerado en imitarle los santos y las almas verdaderamente interiores, renunciando a su propia voluntad.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-7" data-t="Día séptimo" class="">
+<header class="hero"><div class="art"><img src="img/viaje.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 22 de diciembre</p><h1 tabindex="-1">Día séptimo</h1><p class="sub">El camino hacia Belén</p></div></header>
+<div class="ground"><div class="read">
+<p>Representémonos el viaje de María y José hacia Belén, llevando consigo, aún no nacido, al Creador del universo hecho hombre.</p>
+<p>Contemplemos la humildad y la obediencia de este Divino Niño que, aunque de raza judía y habiendo amado durante siglos a su pueblo con una predilección inexplicable, obedece a un príncipe extranjero que ordena el censo de población de su provincia, como si hubiese para Él en esa circunstancia algo que le agradase y quisiese aprovechar la ocasión de hacerse empadronar oficial y auténticamente como súbdito en el momento en que venía al mundo. ¿No es extraño que la humillación, que causa tanta repugnancia a la criatura, parezca ser lo único creado que tenga atractivos para el Creador? ¿No nos enseñará la humildad de Jesús a amar esa hermosa virtud? ¡Que llegue el momento en que aparezca el Deseado de las naciones, porque todo clama por este feliz acontecimiento! El mundo, sumido en la oscuridad y el malestar, buscando y no encontrando alivio a sus males, suspira por su Libertador.</p>
+<p>El anhelo de José y la expectativa de María son cosa que no puede expresar el lenguaje humano. El Padre Eterno se halla, si es lícito emplear esta expresión, adorablemente impaciente por dar a su Hijo único al mundo y verle ocupar su puesto entre las criaturas visibles.</p>
+<p>El Espíritu Santo arde en deseos de presentar a la luz del día esta santa humanidad tan bella que Él mismo ha formado con especial y divino esmero. En cuanto al Divino Niño, objeto de tantos anhelos, recordemos que avanza hacia nosotros lo mismo que hacia Belén. Apresuremos con nuestro deseo el momento de su llegada; purifiquemos nuestras almas para que sean su mística morada y nuestros corazones para que sean su morada terrenal; que nuestros actos de desprendimiento preparen los caminos del Señor y hagan rectos sus senderos.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-8" data-t="Día octavo" class="">
+<header class="hero"><div class="art"><img src="img/abrazo.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 23 de diciembre</p><h1 tabindex="-1">Día octavo</h1><p class="sub">Abrir la puerta del corazón</p></div></header>
+<div class="ground"><div class="read">
+<p>Llegan a Belén José y María, buscando hospedaje en los mesones; pero no lo encuentran, ya por hallarse todo ocupado, ya porque se les rechazase a causa de su pobreza. Nada puede turbar la paz interior de quienes están fijos en Dios. Si José experimentaba sorpresa cuando era rechazado de casa en casa, porque pensaba en María y en el Niño, sonreía también con tranquilidad cuando fijaba sus miradas en su casta esposa. El Niño aún no nacido se regocijaba de aquellas negativas, preludio de sus humillaciones venideras. Cada voz áspera y el ruido de cada puerta que se cerraba ante ellos era lo que había venido a buscar. El deseo de esas humillaciones había contribuido a hacerle tomar la forma humana.</p>
+<p>¡Oh Divino Niño de Belén! Estos días que tantos han pasado en fiestas y diversiones, o descansando en cómodas y ricas mansiones, han sido para vuestros padres días de fatiga y vejaciones de toda clase. ¡Cuántas veces el espíritu de Belén ha sido también el nuestro! ¿No cerramos continuamente, con ruda ignorancia, la puerta a los llamamientos de Dios, que nos solicita convertirnos, santificarnos o conformarnos con su voluntad? ¿No hacemos mal uso de nuestras penas, desconociendo el carácter celestial que cada una lleva grabado a su modo? Dios viene a nosotros muchas veces en la vida, pero no conocemos su rostro o no le reconocemos sino hasta que vuelve la espalda y se aleja después de nuestra negativa.</p>
+<p>Se pone el sol del 24 de diciembre detrás de los tejados de Belén y sus últimos rayos doran las cimas de las rocas escarpadas que la rodean. Hombres rudos codean al Señor en las calles de aquella aldea oriental y cierran sus puertas al ver a su Madre. La bóveda de los cielos aparece purpurina por encima de aquellas colinas frecuentadas por los pastores. Las estrellas van apareciendo una tras otra. Algunas horas más y aparecerá el Verbo eterno.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-dia-9" data-t="Día noveno" class="">
+<header class="hero"><div class="art"><img src="img/reyes.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 2, 24 de diciembre</p><h1 tabindex="-1">Día noveno</h1><p class="sub">El nacimiento del Salvador</p></div></header>
+<div class="ground"><div class="read">
+<p>La noche ha cerrado del todo en las campiñas de Belén. Rechazados por los hombres y viéndose sin abrigo, María y José han salido de la inhospitalaria población y se han refugiado en una gruta al pie de la colina. Seguía a la Reina de los ángeles el jumento que le había servido de humilde cabalgadura durante el viaje, y en aquella cueva hallaron un manso buey, dejado allí probablemente por alguno de los caminantes que habían ido a buscar hospedaje en la ciudad.</p>
+<p>El Divino Niño, desconocido por sus criaturas racionales, va a acudir a los animales para que calienten con su tibio aliento la atmósfera helada de esa noche de invierno y le manifiesten, con su humilde actitud, el respeto y la adoración que le había negado Belén. La rojiza linterna que José tiene en la mano ilumina tenuemente ese pobrísimo recinto, ese pesebre lleno de paja, figura profética de las maravillas del altar y de la íntima unión eucarística que Jesús ha de contraer con los hombres. María está en oración en medio de la gruta, y así van pasando silenciosamente las horas de esa noche llena de misterio.</p>
+<p>Ha llegado la medianoche y, de repente, vemos dentro de ese pesebre, poco antes vacío, al Divino Niño esperado, anunciado y deseado durante tantos siglos. A sus pies se postra su Santísima Madre, en los transportes de una adoración de la cual nada puede dar idea. José se acerca también y le rinde el homenaje con que inaugura su misterioso oficio de padre adoptivo del Redentor. La multitud de ángeles que desciende de los cielos deja estallar su alegría y hace vibrar en los aires las armonías del Gloria in excelsis, eco de la adoración que se produce en torno del Altísimo, hecha perceptible por un instante a los oídos de la tierra.</p>
+<p>Convocados por ellos, vienen los pastores de la comarca a adorar al recién nacido y a presentarle sus humildes ofrendas. Ya brilla en Oriente la misteriosa estrella de Jacob y se pone en marcha hacia Belén la caravana de los Reyes Magos, que vendrán a depositar a los pies del Divino Niño el oro, el incienso y la mirra, símbolos de la caridad, la adoración y la mortificación. ¡Oh adorado Niño! Nosotros también, los que hemos hecho esta novena para prepararnos al día de vuestra Navidad, queremos ofreceros nuestra pobre adoración.</p>
+<p>¡No la rechacéis! Ven a nuestras almas; ven a nuestros corazones llenos de amor. Encended en ellos la devoción a vuestra santa infancia, no intermitente ni circunscrita al tiempo de Navidad, sino constante en todos los tiempos; devoción que, fielmente practicada, nos conduzca a la vida eterna, librándonos del pecado y sembrando en nosotros todas las virtudes cristianas.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-virgen-maria" data-t="Oración a la Virgen María" class="">
+<header class="hero"><div class="art"><img src="img/anunciacion.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 3</p><h1 tabindex="-1">Oración a la Virgen María</h1><p class="sub">Soberana María, modelo de espera y humildad.</p></div></header>
+<div class="ground"><div class="read">
+<p>Soberana María, que por vuestras grandes virtudes y especialmente por vuestra humildad merecisteis que todo un Dios os escogiese por Madre suya, os suplico que vos misma preparéis y dispongáis mi alma y la de todos los que en este tiempo hiciesen esta novena, para el nacimiento espiritual de vuestro adorado Hijo.</p>
+<p>¡Oh dulcísima Madre!, comunicadme algo del profundo recogimiento y divina ternura con que lo aguardasteis vos, para que nos hagáis menos indignos de verle, amarle y adorarle por toda la eternidad. Amén.</p><aside><b>Al final</b>Rezar tres veces el Avemaría.</aside>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-san-jose" data-t="Oración a San José" class="">
+<header class="hero"><div class="art"><img src="img/familia.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 4</p><h1 tabindex="-1">Oración a San José</h1><p class="sub">Esposo de María y padre adoptivo de Jesús.</p></div></header>
+<div class="ground"><div class="read">
+<p>¡Oh santísimo José, esposo de María y padre adoptivo de Jesús! Infinitas gracias doy a Dios porque os escogió para tan soberanos misterios y os adornó con todos los dones proporcionados a tan excelente grandeza.</p>
+<p>Os ruego, por el amor que tuvisteis al Divino Niño, que me abracéis en fervorosos deseos de verle y recibirle sacramentalmente, mientras en su divina esencia le veo y le gozo en el cielo. Amén.</p><aside><b>Al final</b>Rezar un Padrenuestro, un Avemaría y un Gloria.</aside>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-nino-jesus" data-t="Oración al Niño Jesús" class="">
+<header class="hero"><div class="art"><img src="img/pesebre.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 5</p><h1 tabindex="-1">Oración al Niño Jesús</h1><p class="sub">Presenta en silencio la gracia que más necesitas.</p></div></header>
+<div class="ground"><div class="read">
+<p>Acordaos, ¡oh dulcísimo Niño Jesús!, que dijisteis a la venerable Margarita del Santísimo Sacramento, y en persona suya a todos vuestros devotos, estas palabras tan consoladoras para nuestra pobre humanidad agobiada y doliente: “Todo lo que quieras pedir, pídelo por los méritos de mi infancia y nada te será negado”.</p>
+<p>Llenos de confianza en vos, ¡oh Jesús!, que sois la misma verdad, venimos a exponeros toda nuestra miseria. Ayudadnos a llevar una vida santa, para conseguir una eternidad bienaventurada. Concedednos, por los méritos infinitos de vuestra infancia, la gracia de la cual necesitamos tanto.</p>
+<p>Nos entregamos a vos, ¡oh Niño omnipotente!, seguros de que no quedará frustrada nuestra esperanza y de que, en virtud de vuestra divina promesa, acogeréis y despacharéis favorablemente nuestra súplica. Amén.</p>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-gozos" data-t="Gozos navideños" class="verse">
+<header class="hero"><div class="art"><img src="img/angeles.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 6</p><h1 tabindex="-1">Gozos navideños</h1><p class="sub">Después de cada estrofa, todos responden el estribillo.</p></div></header>
+<div class="ground"><div class="read">
+<p class="coro"><b>Todos</b>Dulce Jesús mío, mi Niño adorado: ¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p><ol class="gozos"><li><p>¡Oh Sapiencia suma del Dios soberano,<br>que a infantil alcance te rebajas sacro!<br>¡Oh Divino Niño, ven para enseñarnos<br>la prudencia que hace verdaderos sabios!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Oh Adonai potente que, a Moisés hablando,<br>de Israel al pueblo diste los mandatos!<br>¡Ah, ven prontamente para rescatarnos,<br>y que un niño débil muestre fuerte el brazo!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Oh raíz sagrada de Jesé, que en lo alto<br>presentas al orbe tu fragante nardo!<br>Dulcísimo Niño, que has sido llamado<br>lirio de los valles, bella flor del campo.</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Llave de David que abre al desterrado<br>las cerradas puertas del regio palacio!<br>¡Sácanos, oh Niño, con tu blanca mano,<br>de la cárcel triste que labró el pecado!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Oh lumbre de Oriente, sol de eternos rayos,<br>que entre las tinieblas tu esplendor veamos!<br>Niño tan precioso, dicha del cristiano,<br>luzca la sonrisa de tus dulces labios.</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Espejo sin mancha, Santo de los santos,<br>sin igual imagen del Dios soberano!<br>¡Borra nuestras culpas, salva al desterrado<br>y, en forma de Niño, da al mísero amparo!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Rey de las naciones, Emmanuel preclaro,<br>de Israel anhelo, pastor del rebaño!<br>¡Niño que apacientas con suave cayado<br>ya la oveja arisca, ya el cordero manso!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ábranse los cielos y llueva de lo alto<br>bienhechor rocío como riego santo!<br>¡Ven, hermoso Niño; ven, Dios humanado!<br>¡Luce, hermosa estrella! ¡Brota, flor del campo!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ven, que ya María previene sus brazos,<br>do su Niño vean en tiempo cercano!<br>¡Ven, que ya José, con anhelo sacro,<br>se dispone a hacerse de tu amor sagrario!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Del débil auxilio, del doliente amparo,<br>consuelo del triste, luz del desterrado!<br>¡Vida de mi vida, mi dueño adorado,<br>mi constante amigo, mi divino hermano!</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ven ante mis ojos, de ti enamorados!<br>¡Bese ya tus plantas, bese ya tus manos!<br>Prosternado en tierra te tiendo los brazos,<br>y aun más que mis frases te dice mi llanto.</p><p class="res">Ven a nuestras almas…</p></li><li><p>¡Ven, Salvador nuestro, por quien suspiramos!<br>¡Ven a nuestras almas! ¡Ven, no tardes tanto!</p></li></ol>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-villancico" data-t="Noche de paz" class="verse">
+<header class="hero"><div class="art"><img src="img/belen.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Paso 7, villancico de cierre</p><h1 tabindex="-1">Noche de paz</h1><p class="sub">Villancico tradicional para cerrar el encuentro.</p></div></header>
+<div class="ground"><div class="read">
+<div class="song"><div><h2>Estrofa 1</h2><p>Noche de paz, noche de amor,<br>todo duerme en derredor.<br>Entre sus astros que esparcen su luz,<br>bella anunciando al Niñito Jesús,<br>brilla la estrella de paz,<br>brilla la estrella de paz.</p></div><div><h2>Estrofa 2</h2><p>Noche de paz, noche de amor,<br>todo duerme en derredor.<br>Solo velan en la oscuridad<br>los pastores que en el campo están,<br>y la estrella de Belén,<br>y la estrella de Belén.</p></div><div><h2>Estrofa 3</h2><p>Noche de paz, noche de amor,<br>todo duerme en derredor.<br>Sobre el santo Niño Jesús<br>una estrella esparce su luz.<br>Brilla sobre el Rey,<br>brilla sobre el Rey.</p></div><div><h2>Estrofa 4</h2><p>Noche de paz, noche de amor,<br>todo duerme en derredor.<br>Fieles velando allí en Belén,<br>los pastores, la Madre también,<br>y la estrella de paz,<br>y la estrella de paz.</p></div></div>
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+<section id="v-feliz-navidad" data-t="Esta Navidad, regala momentos" class="end">
+<header class="hero"><div class="art"><img src="img/abrazo.jpg" alt="" width="1100" height="1100" loading="lazy"></div><div class="tit"><p class="kick">Feliz Navidad</p><h1 tabindex="-1">Esta Navidad, regala momentos</h1><p class="sub">Porque un abrazo, una conversación o un rato más juntos pueden convertirse en el mejor regalo.</p></div></header>
+<div class="ground"><div class="read">
+
+</div><nav class="pn" aria-label="Anterior y siguiente"></nav></div></section>
+</main>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+document.documentElement.classList.add('js');
+
+/* Día de hoy (fecha local) y día elegido para el recorrido de la noche */
+const d=new Date(),today=d.getMonth()===11&&d.getDate()>=16&&d.getDate()<=24?d.getDate()-15:0;
+let day=today||1;
+const names=i=>$('#v-dia-'+i).dataset.t;
+if(today){$$(`[data-day="${today}"]`).forEach(a=>a.classList.add('hoy'));$('#start').textContent='Rezar hoy: '+names(today)}
+$('#start').addEventListener('click',()=>{day=today||1});
+
+/* Navegación por secciones */
+const menu=$('#menu'),veil=$('#veil'),open=$('#open'),wide=matchMedia('(min-width:960px)');
+const doc=document.documentElement;
+const sync=()=>open.setAttribute('aria-expanded',wide.matches?!doc.classList.contains('hide'):menu.classList.contains('open'));
+/* Celular: panel deslizante. PC: panel fijo que se puede ocultar (se recuerda) */
+const toggle=(on,back)=>{menu.classList.toggle('open',on);veil.classList.toggle('open',on);sync();if(on)$('#close').focus();else if(back)open.focus()};
+const pin=on=>{doc.classList.toggle('hide',!on);store.set('novena-menu',on?'1':'0');sync();dispatchEvent(new Event('resize'))};
+if(store.get('novena-menu')==='0')doc.classList.add('hide');
+open.onclick=()=>wide.matches?pin(doc.classList.contains('hide')):toggle(true);
+$('#close').onclick=()=>{if(wide.matches){pin(false);open.focus()}else toggle(false,true)};
+veil.onclick=()=>toggle(false,true);wide.addEventListener('change',()=>toggle(false));
+const link=(id,cls,lab)=>`<a class="${cls}" href="#${id}"><small>${lab}</small>${$('#v-'+id).dataset.t}</a>`;
+let cur='';
+const order=()=>['inicio','orden','oracion-diaria','dia-'+day,'virgen-maria','san-jose','nino-jesus','gozos','villancico','feliz-navidad'];
+const around=()=>{const o=order(),i=o.indexOf(cur);return[o[i-1],o[i+1]]};
+const show=first=>{
+  let id=location.hash.slice(1);if(!document.getElementById('v-'+id))id='inicio';
+  const m=id.match(/^dia-(\d)$/);if(m)day=+m[1];
+  cur=id;
+  $$('section').forEach(s=>s.classList.toggle('on',s.id==='v-'+id));
+  $$('a[href]',menu).forEach(a=>{if(a.getAttribute('href')==='#'+id&&!a.hasAttribute('data-today')&&!a.classList.contains('brand')){a.setAttribute('aria-current','page');if(wide.matches||first)a.scrollIntoView({block:'nearest'})}else a.removeAttribute('aria-current')});
+  const s=$('#v-'+id),pn=$('.pn',s),[p,n]=around();
+  $('#now').textContent=s.dataset.t;
+  $$('[data-today]').forEach(a=>a.href='#dia-'+day);
+  if(pn)pn.innerHTML=(p?link(p,'','Anterior'):'')+(n?link(n,'n','Siguiente'):'<a class="n" href="#inicio">Volver al inicio</a>');
+  toggle(false);scrollTo(0,0);if(!first)$('h1',s).focus({preventScroll:true});
+};
+addEventListener('hashchange',()=>show());
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&menu.classList.contains('open'))return toggle(false,true);
+  if(e.altKey||e.ctrlKey||e.metaKey||menu.classList.contains('open'))return;
+  const t=around()[{ArrowLeft:0,ArrowRight:1}[e.key]];if(t)location.hash=t;
+});
+
+/* Zoom: amplía textos e ilustraciones y reacomoda el contenido al ancho disponible */
+const main=$('main');
+let z=+store.get('novena-zoom')||1;
+const layout=()=>{
+  const w=main.clientWidth,max=Math.min(3,Math.max(1.5,Math.floor(w/190*4)/4));
+  z=Math.min(max,Math.max(.5,z));doc.style.setProperty('--z',z);
+  const e=w/z;main.classList.toggle('mid',e<=890&&e>640);main.classList.toggle('nar',e<=640);main.classList.toggle('big',e<310);
+  $('#pct').textContent=Math.round(z*100)+'%';$('#less').disabled=z<=.5;$('#more').disabled=z>=max;
+};
+const zoom=v=>{ /* conserva el punto de lectura */
+  const s=$('section.on'),mark=$$('p,li,h1,h2',s).find(e=>e.getBoundingClientRect().bottom>70),y=mark&&mark.getBoundingClientRect().top,top=scrollY<5;
+  z=Math.round(v*100)/100;layout();store.set('novena-zoom',z);
+  if(mark&&!top)scrollBy(0,mark.getBoundingClientRect().top-y);
+};
+$('#less').onclick=()=>zoom(z-.25);$('#more').onclick=()=>zoom(z+.25);$('#pct').onclick=()=>zoom(1);
+addEventListener('wheel',e=>{if(e.ctrlKey){e.preventDefault();zoom(z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))/400))}},{passive:false});
+addEventListener('resize',layout);layout();
+show(true);
+
+/* Nieve */
+const c=$('#snow'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)');
+let W,H,F=[],raf=0,last=0;
+const draw=t=>{
+  const k=Math.min(50,t-last)/16;last=t;x.clearRect(0,0,W,H);x.fillStyle='#fff';
+  for(const f of F){
+    if(!still.matches){f.y+=f.v*k;f.x+=Math.sin(t/1400+f.p)*.35*k;if(f.y>H+6){f.y=-6;f.x=Math.random()*W}}
+    x.globalAlpha=f.a;x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fill();
+  }
+  raf=still.matches||document.hidden?0:requestAnimationFrame(draw);
+};
+const go=()=>{cancelAnimationFrame(raf);last=performance.now();draw(last)};
+const fit=()=>{const r=Math.min(2,devicePixelRatio||1),ow=W;W=innerWidth;H=innerHeight;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0);
+  if(ow!==W)F=Array.from({length:Math.min(170,Math.round(W*H/6500))},()=>{const z=Math.random()**2;return{x:Math.random()*W,y:Math.random()*H,r:1+z*3.2,v:.35+z*1.1,a:.45+z*.5,p:Math.random()*7}});go()};
+addEventListener('resize',fit);document.addEventListener('visibilitychange',go);still.addEventListener('change',go);fit();
+}
+</script></body></html>
